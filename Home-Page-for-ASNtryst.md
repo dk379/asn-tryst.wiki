@@ -9,6 +9,10 @@ For now, this includes team members and few useful links.
 * James Reilly <fun//fb.com>,
 * Christian Teuschel <cteusche//ripe.net>,
 
+## RIPE71 Presentation:
+
+https://ripe71.ripe.net/presentations/102-RIPE71_ASNtryst_RIPE_Atlas_Hackathon_Project.pdf
+
 ## Hackathon Report:
 
 TBD
