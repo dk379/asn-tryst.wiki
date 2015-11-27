@@ -15,4 +15,5 @@ TBD
 
 ## Press:
 
-https://labs.apnic.net/?p=737
+* http://blog.apnic.net/2015/11/26/hackathon-ripe-atlas-delivers-results-ripe-71/ 
+* https://labs.apnic.net/?p=737
